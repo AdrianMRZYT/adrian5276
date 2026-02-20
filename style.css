@@ -50,3 +50,28 @@ header img {
   background: none;
   cursor: pointer;
 }
+
+.home {
+    display: flex;
+    margin: 75px;
+    gap: 1px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.home section{
+    width: 500px;
+}
+
+.home section h2 {
+    font-size: 35px;
+    margin: 1px;
+    color: #000000;
+}
+
+.home section p {
+    font-size: 20px;
+    font-weight: 400;
+    color: #000000;
+}
