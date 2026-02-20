@@ -1,8 +1,30 @@
 body {
-    background: linear-gradient(180deg, rgba(255, 255, 255, 1) 0%, rgba(184, 184, 184, 1) 100%);
+    background: #ffffff;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 1) 0%, rgba(184, 184, 184, 1) 67%);
     background-repeat: no-repeat;
     background-size: 100% 100%;
-  font-family: Roboto, sans-serif;
+    font-family: Roboto, sans-serif;
+    width: 100vw;
+    height: 100vh;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: 500;
+  font-size: 30px;
+  
+}
+
+nav a:hover {
+  color: #696969;
+  transition: color 0.2s ease;
+  border-bottom: #000000 3px solid;
 }
 
 header {
