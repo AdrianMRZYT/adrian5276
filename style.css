@@ -1,11 +1,10 @@
 body {
     background: #ffffff;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 1) 0%, rgba(184, 184, 184, 1) 67%);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 1) 0%, rgb(210, 210, 210) 67%);
     background-repeat: no-repeat;
     background-size: 100% 100%;
     font-family: Roboto, sans-serif;
-    width: 100vw;
-    height: 100vh;
+    height: 100%;
 }
 
 nav {
